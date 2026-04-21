@@ -157,7 +157,7 @@ summarise(
 ungroup()
 
 xpos=5.54
-ypos=0.37
+ypos=0.335
 ystep=0.031
 fontsize2=9
 
@@ -174,7 +174,7 @@ plot1 <- ggplot(comp1, aes(x=pop, y=increase2)) +
     theme(text = element_text(size=fontsize), 
           title = element_text(size=fontsize),
           legend.title=element_blank(),
-          legend.position=c(.87,.9)) +
+          legend.position=c(.87,.85)) +
     scale_color_manual(values = colorvalue, labels = phenolabel) +
     scale_y_continuous(labels = scales::percent) + scale_y_continuous(
     breaks = c(-0.1, 0, 0.1, 0.2, 0.3, 0.5, 0.55, 0.6),  # show "before and after" values
